@@ -8,6 +8,6 @@
 * Created a simulated LAN network
 * Pinged a computer within the network
 
-###[Lab 2-2](https://docs.google.com/document/d/1v9zB4ckKLTeldXIwubdRvMzczbKVzFOU38PCZ2EdHEk/edit?tab=t.0)
+### [Lab 2-2](https://docs.google.com/document/d/1v9zB4ckKLTeldXIwubdRvMzczbKVzFOU38PCZ2EdHEk/edit?tab=t.0)
 * Recorded ip addresses
 * Observed how WireShark can help you see signal transmissions across LAN networks

@@ -16,3 +16,8 @@
 * Recorded the results of arp -d using Wireshark
 * Pinged neighboring computer and recorded using Wireshark
 ####     Overall this lab was cool, and demonstrated how broadcasting a message to find an IP address works
+
+## [Lab 3-2](https://docs.google.com/document/d/1WMn-bgkqcWmq0GOzEIJt8JMoC9uAzvtHSt9ED51h2YY/edit?tab=t.0)
+* Recorded results of pinging neighboring computer
+* Examined MAC addresses of Google and neighboring computer
+#### Overall this lab helped me understand how Mac addresses are visible during ping requests, and how if the ping isn't on the same LAN it will just spit back my default gateway MAC address.

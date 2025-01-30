@@ -15,4 +15,4 @@
 ### [Lab 3-1](https://docs.google.com/document/d/1JMvzaRN9uyGLWPUlqwJJwpwQgZG0RKNyw4805UD9sJQ/edit?tab=t.0)
 * Recorded the results of arp -d using Wireshark
 * Pinged neighboring computer and recorded using Wireshark
-# Overall this lab was cool, and demonstrated how broadcasting a message to find an IP address works
+#### Overall this lab was cool, and demonstrated how broadcasting a message to find an IP address works

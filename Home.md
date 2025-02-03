@@ -7,6 +7,7 @@
 * Downloaded Cisco Packet Tracer
 * Created a simulated LAN network
 * Pinged a computer within the network
+* [Cisco Packet Tracer File](https://drive.google.com/drive/folders/1-Nk2JhSQjaBWLAEU8IvkFJfmIQksU3EF?dmr=1&ec=wgc-drive-hero-goto)
 
 ## [Lab 2-2](https://docs.google.com/document/d/1v9zB4ckKLTeldXIwubdRvMzczbKVzFOU38PCZ2EdHEk/edit?tab=t.0)
 * Recorded ip addresses

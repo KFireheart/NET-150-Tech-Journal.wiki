@@ -27,3 +27,10 @@
 * Used Cisco Packet tracer to set up a mini LAN network
 * Interfaced with Cisco switch to see the mac address table: show mac-address-table
 * [Cisco Packet Tracer file](https://drive.google.com/drive/folders/1-Nk2JhSQjaBWLAEU8IvkFJfmIQksU3EF?dmr=1&ec=wgc-drive-hero-goto)
+
+## [Lab 4-2](https://docs.google.com/document/d/1bTWQvEVAREl7koEaP_sCdXVij7uzJ-Hru81t1uu9L7A/edit?tab=t.0)
+* Used Cisco Packet Tracer to observe pings with a multilayered switch
+* To add the default gateway on a PC: Go to Config/Settings/Default Gateway
+* To add Ip addresses/subnet masks to a multilayered switch: Config/fast ethernet
+* To enter simulation mode press the simulation button in the bottom right corner
+* To show different packets in this mode press: Show All/None

@@ -21,3 +21,7 @@
 * Recorded results of pinging neighboring computer
 * Examined MAC addresses of Google and neighboring computer
 #### Overall this lab helped me understand how Mac addresses are visible during ping requests, and how if the ping isn't on the same LAN it will just spit back my default gateway MAC address.
+
+## [Lab 4-1](https://docs.google.com/document/d/1Z3WEFn3ycxCbQIQ2zTQE7mkrnS488tHV7ZdDDrnc6o4/edit?tab=t.0)
+* Used Cisco Packet tracer to set up a mini LAN network
+* Interfaced with Cisco switch to see the mac address table: show mac-address-table

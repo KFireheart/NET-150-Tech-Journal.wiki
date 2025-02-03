@@ -25,3 +25,4 @@
 ## [Lab 4-1](https://docs.google.com/document/d/1Z3WEFn3ycxCbQIQ2zTQE7mkrnS488tHV7ZdDDrnc6o4/edit?tab=t.0)
 * Used Cisco Packet tracer to set up a mini LAN network
 * Interfaced with Cisco switch to see the mac address table: show mac-address-table
+* [Cisco Packet Tracer file](https://drive.google.com/drive/folders/1-Nk2JhSQjaBWLAEU8IvkFJfmIQksU3EF?dmr=1&ec=wgc-drive-hero-goto)

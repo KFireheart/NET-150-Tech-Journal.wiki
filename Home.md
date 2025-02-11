@@ -34,3 +34,9 @@
 * To add Ip addresses/subnet masks to a multilayered switch: Config/fast ethernet
 * To enter simulation mode press the simulation button in the bottom right corner
 * To show different packets in this mode press: Show All/None
+
+## [Lab 4-3](https://docs.google.com/document/d/1ymSemftVAWSGCRNEKs0HZfWhe6P1coHOefaLqTnOrWw/edit?tab=t.0)
+* Used Cisco Packet Tracer to simulate two different switches connected to the same router
+* Pinged from one side of switch 1, to the other side of switch 2
+* Used simulation mode to see how HTTP packets traverse through the network
+* Troubleshooting: I attempted to fix my issue with not being able to ping by looking at where the packet stopped(before default gateway)

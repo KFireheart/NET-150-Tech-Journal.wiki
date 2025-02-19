@@ -31,12 +31,18 @@
 ## [Lab 4-2](https://docs.google.com/document/d/1bTWQvEVAREl7koEaP_sCdXVij7uzJ-Hru81t1uu9L7A/edit?tab=t.0)
 * Used Cisco Packet Tracer to observe pings with a multilayered switch
 * To add the default gateway on a PC: Go to Config/Settings/Default Gateway
-* To add Ip addresses/subnet masks to a multilayered switch: Config/fast ethernet
-* To enter simulation mode press the simulation button in the bottom right corner
+* To add IP addresses/subnet masks to a multilayered switch: Config/fast ethernet
+* To enter simulation mode, press the simulation button in the bottom right corner
 * To show different packets in this mode press: Show All/None
 
 ## [Lab 4-3](https://docs.google.com/document/d/1ymSemftVAWSGCRNEKs0HZfWhe6P1coHOefaLqTnOrWw/edit?tab=t.0)
 * Used Cisco Packet Tracer to simulate two different switches connected to the same router
 * Pinged from one side of switch 1, to the other side of switch 2
 * Used simulation mode to see how HTTP packets traverse through the network
-* Troubleshooting: I attempted to fix my issue with not being able to ping by looking at where the packet stopped(before default gateway)
+* Troubleshooting: I attempted to fix my issue with not being able to ping by looking at where the packet stopped(before the default gateway)
+
+##m[Lab 5-1](https://docs.google.com/document/d/1OFmxDZ-e3o7DyLdEJeWWnOalWV-NSBUTWDN59FBR21Q/edit?tab=t.0)
+* Used Packet Tracer to make a 3 networks all connected to one router
+* To connect to the router I used straight through cables
+* I added an IP address to the router's ports
+* I added the same IP of the ports for the default gateway for each computer, and then assigned each one a unique IP address

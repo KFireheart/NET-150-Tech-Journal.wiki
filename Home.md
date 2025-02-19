@@ -41,7 +41,7 @@
 * Used simulation mode to see how HTTP packets traverse through the network
 * Troubleshooting: I attempted to fix my issue with not being able to ping by looking at where the packet stopped(before the default gateway)
 
-##m[Lab 5-1](https://docs.google.com/document/d/1OFmxDZ-e3o7DyLdEJeWWnOalWV-NSBUTWDN59FBR21Q/edit?tab=t.0)
+## [Lab 5-1](https://docs.google.com/document/d/1OFmxDZ-e3o7DyLdEJeWWnOalWV-NSBUTWDN59FBR21Q/edit?tab=t.0)
 * Used Packet Tracer to make a 3 networks all connected to one router
 * To connect to the router I used straight through cables
 * I added an IP address to the router's ports

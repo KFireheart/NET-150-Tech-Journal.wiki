@@ -46,3 +46,7 @@
 * To connect to the router I used straight through cables
 * I added an IP address to the router's ports
 * I added the same IP of the ports for the default gateway for each computer, and then assigned each one a unique IP address
+
+## [Lab 6-2](https://docs.google.com/document/d/1asbaItPFOTGf3sdSC5NxmP2K2LSnc56hJZuGfKbvFzk/edit?tab=t.0)
+* Using Packet tracer I made 3 different subnets all under the same network
+* 

@@ -54,3 +54,4 @@
 * Using Packet tracer I made 6 networks, connected over 2 different LANs
 * I attempted to get the pings to work from one LAN to another but I was unsuccessful
 * I was successful with getting the devices to ping each other on the same LAN, but I wasnt able to get the message to completely cross and come back.
+[Packet Tracer File](https://drive.google.com/drive/folders/1-Nk2JhSQjaBWLAEU8IvkFJfmIQksU3EF)

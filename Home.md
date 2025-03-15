@@ -49,4 +49,8 @@
 
 ## [Lab 6-2](https://docs.google.com/document/d/1asbaItPFOTGf3sdSC5NxmP2K2LSnc56hJZuGfKbvFzk/edit?tab=t.0)
 * Using Packet tracer I made 3 different subnets all under the same network
-* 
+
+## [Lab 7-1](https://docs.google.com/document/d/1ghuFFpP7TwYpuceebcXa6ANUSTErgecZE7AaAlplZ5Q/edit?tab=t.0)
+* Using Packet tracer I made 6 networks, connected over 2 different LANs
+* I attempted to get the pings to work from one LAN to another but I was unsuccessful
+* I was successful with getting the devices to ping each other on the same LAN, but I wasnt able to get the message to completely cross and come back.

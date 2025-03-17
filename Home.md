@@ -26,7 +26,7 @@
 ## [Lab 4-1](https://docs.google.com/document/d/1Z3WEFn3ycxCbQIQ2zTQE7mkrnS488tHV7ZdDDrnc6o4/edit?tab=t.0)
 * Used Cisco Packet tracer to set up a mini LAN network
 * Interfaced with Cisco switch to see the mac address table: show mac-address-table
-* [Cisco Packet Tracer file](https://drive.google.com/drive/folders/1-Nk2JhSQjaBWLAEU8IvkFJfmIQksU3EF?dmr=1&ec=wgc-drive-hero-goto)
+* [Cisco Packet Tracer file](https://drive.google.com/file/d/1D3yU2hneoHa6ZkE-EAcwYd-jRB2GMKPY/view?usp=sharing)
 
 ## [Lab 4-2](https://docs.google.com/document/d/1bTWQvEVAREl7koEaP_sCdXVij7uzJ-Hru81t1uu9L7A/edit?tab=t.0)
 * Used Cisco Packet Tracer to observe pings with a multilayered switch

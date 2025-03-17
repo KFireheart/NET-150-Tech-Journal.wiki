@@ -54,7 +54,7 @@
 * Using Packet tracer I made 6 networks, connected over 2 different LANs
 * I attempted to get the pings to work from one LAN to another but I was unsuccessful
 * I was successful with getting the devices to ping each other on the same LAN, but I wasnt able to get the message to completely cross and come back.
-* [Packet Tracer File](https://drive.google.com/drive/folders/1-Nk2JhSQjaBWLAEU8IvkFJfmIQksU3EF)
+* [Packet Tracer file](https://drive.google.com/file/d/1Xrke6mZIDcgo4m_mGWJ4jdHLnj0nmflt/view?usp=sharing)
 
 ## [Lab 9-1](https://docs.google.com/document/d/1tMxAlNbeYtWAH8GLvzargQrft8kU6qqbk5TcwOGtaxE/edit?tab=t.0)
 * Using Packet tracer I added static routes to a network with 3 subnets

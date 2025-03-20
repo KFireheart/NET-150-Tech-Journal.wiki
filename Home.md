@@ -66,3 +66,4 @@
 * Using packet tracer I created 2 LANs connected with two routers
 * Each LAN had 2 subnets
 * Using static routing I connected the two routers with a serial connection
+* [Packet Tracer File](https://drive.google.com/drive/folders/1-Nk2JhSQjaBWLAEU8IvkFJfmIQksU3EF)

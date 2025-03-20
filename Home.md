@@ -61,3 +61,8 @@
 * I did this by using the command in the CLI called: ip route 0.0.0.0 255.255.255.0 0.0.0.0
 * Note make sure to change the end hop to the current port you want to go to
 * [Packet tracer file](https://drive.google.com/file/d/1tsR2utjO_zlmbrYnQZ_aCambDkiS0ums/view?usp=sharing)
+
+## [Lab 9-2](https://docs.google.com/document/d/1ftvkHLC1LBgWXYxGdhTH-ttwgvj_ICqlpW9pfVlDz0g/edit?tab=t.0)
+* Using packet tracer I created 2 LANs connected with two routers
+* Each LAN had 2 subnets
+* Using static routing I connected the two routers with a serial connection

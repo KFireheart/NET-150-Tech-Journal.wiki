@@ -67,3 +67,9 @@
 * Each LAN had 2 subnets
 * Using static routing I connected the two routers with a serial connection
 * [Packet Tracer File](https://drive.google.com/drive/folders/1-Nk2JhSQjaBWLAEU8IvkFJfmIQksU3EF)
+
+## [Lab 10-1](https://docs.google.com/document/d/18O6icJGKwKzX19YV8XuXmb6co6qA3kY-288XirOzq6g/edit?tab=t.0)
+* Using packet tracer I added RIP routing to 3 LANs
+* Using the CLI interface I put in these commands: enable, config, router rip, version 2, network 0.0.0.0
+* Note: Always make sure that you only add the current network the router is on and the next hop
+[Packet Tracer File](https://drive.google.com/file/d/1_LAqNLKIFVVyZqY_a3xotIZR2c3xcbaE/view?usp=sharing)

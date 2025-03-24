@@ -72,4 +72,4 @@
 * Using packet tracer I added RIP routing to 3 LANs
 * Using the CLI interface I put in these commands: enable, config, router rip, version 2, network 0.0.0.0
 * Note: Always make sure that you only add the current network the router is on and the next hop
-[Packet Tracer File](https://drive.google.com/file/d/1_LAqNLKIFVVyZqY_a3xotIZR2c3xcbaE/view?usp=sharing)
+* [Packet Tracer File](https://drive.google.com/file/d/1_LAqNLKIFVVyZqY_a3xotIZR2c3xcbaE/view?usp=sharing)

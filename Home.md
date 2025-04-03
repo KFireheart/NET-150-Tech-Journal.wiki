@@ -73,3 +73,10 @@
 * Using the CLI interface I put in these commands: enable, config, router rip, version 2, network 0.0.0.0
 * Note: Always make sure that you only add the current network the router is on and the next hop
 * [Packet Tracer File](https://drive.google.com/file/d/1_LAqNLKIFVVyZqY_a3xotIZR2c3xcbaE/view?usp=sharing)
+
+## [Lab 11-1](https://docs.google.com/document/d/1k9vLFo-qfeKEqYLh09hqlql4U7uDYXOKiPRAGao0wGw/edit?tab=t.0)
+* Using packet tracer I added VLANS to simulate how wifi vlans work
+* To add a vlan on a switch: config > VLAN > vlan number, vlan name
+* To add a vlan to a port on a switch: config > fastEathernet > vlan dropdown
+* To add a trunk configuration: config > fastEathernet > change from access to Trunk 
+* [Packet Tracer File](https://drive.google.com/drive/folders/1-Nk2JhSQjaBWLAEU8IvkFJfmIQksU3EF)

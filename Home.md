@@ -79,4 +79,4 @@
 * To add a vlan on a switch: config > VLAN > vlan number, vlan name
 * To add a vlan to a port on a switch: config > fastEathernet > vlan dropdown
 * To add a trunk configuration: config > fastEathernet > change from access to Trunk 
-* [Packet Tracer File](https://drive.google.com/drive/folders/1-Nk2JhSQjaBWLAEU8IvkFJfmIQksU3EF)
+* [Packet Tracer File](https://drive.google.com/file/d/1YycmLWbPLqp-jhCX_ZNzzR9htfs2Eaan/view?usp=sharing)

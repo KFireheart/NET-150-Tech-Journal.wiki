@@ -80,3 +80,15 @@
 * To add a vlan to a port on a switch: config > fastEathernet > vlan dropdown
 * To add a trunk configuration: config > fastEathernet > change from access to Trunk 
 * [Packet Tracer File](https://drive.google.com/file/d/1YycmLWbPLqp-jhCX_ZNzzR9htfs2Eaan/view?usp=sharing)
+
+## [Lab 11-2](https://docs.google.com/document/d/1fpCw2RVrB8jOGvroeTqaTScuxCljpYHk78Nk4ZpHXyA/edit?tab=t.0)
+* Using packet tracer I added the ability to ping all pcs on the network
+* I did this by adding a new trunk port connecting to a router
+* I used these commands to fix an issue with ne vlan:
+ * config t
+ * interface FastEthernet0/0.10
+ * no encapsulation dot1Q 10 native
+ * encapsulation dot1Q 10
+ * ip address 192.168.10.1 255.255.255.0
+* [Packet Tracer File](https://drive.google.com/drive/folders/1-Nk2JhSQjaBWLAEU8IvkFJfmIQksU3EF)
+

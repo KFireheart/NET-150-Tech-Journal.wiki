@@ -92,3 +92,9 @@
  * ip address 192.168.10.1 255.255.255.0
 * [Packet Tracer File](https://drive.google.com/drive/folders/1-Nk2JhSQjaBWLAEU8IvkFJfmIQksU3EF)
 
+## [Lab 12-2 ](https://docs.google.com/document/d/1dTGYZ6ZdNKrSxMEqx3sMoUZdIk8p0n1q8X28Bjc4Qw8/edit?usp=sharing)
+* Used packet tracer to build a WAN
+* Setup Wireless router
+* Setup Wireless connections on 3 laptops
+* Checked connectivity to web server using the web browser on each laptop
+* [Packet Tracer File](https://drive.google.com/file/d/1yOwn7vNKWu7YbYJognCm3I1adQGysgJo/view?usp=sharing)
